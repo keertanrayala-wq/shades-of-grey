@@ -4,7 +4,7 @@
 
 ## Play
 
-[Play The Echo Orchestra](https://keertanrayala-wq.github.io/shades-of-grey/shades-of-grey.html?v=echo-orchestra)
+[Play The Echo Orchestra](https://keertanrayala-wq.github.io/shades-of-grey/shades-of-grey.html?v=sound-workshop)
 
 ## How to play
 
@@ -13,4 +13,4 @@
 - Get the phrase right to grow it and raise your echo score.
 - Choose **Listen again** if you need another pass.
 
-The game creates its Glass, Wood, String, and Air sounds in your browser. Start the game to enable audio.
+Use the **Make your own sound** workshop to select a waveform, adjust pitch and brightness, and add echo. The Glass, Wood, String, and Air instruments and workshop tones are synthesized in your browser.
