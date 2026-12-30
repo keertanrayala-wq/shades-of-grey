@@ -1,16 +1,25 @@
-# Shades of Grey
+# Shades of Grey — The Echo Orchestra
 
-**The Echo Orchestra** is a monochrome listening game. Hear a short phrase played by four strange instruments, then echo it back by choosing the instruments in the same order.
+A monochrome music game where you listen, echo, and make sounds with a small browser orchestra.
 
 ## Play
 
-[Play The Echo Orchestra](https://keertanrayala-wq.github.io/shades-of-grey/shades-of-grey.html?v=b9e2d84)
+[Open The Echo Orchestra](https://keertanrayala-wq.github.io/shades-of-grey/shades-of-grey.html?v=octave6)
 
-## How to play
+## Echo game
 
-- Listen to the phrase.
-- Click the four instrument cards in the same order, or use keys **1–4**.
-- Get the phrase right to grow it and raise your echo score.
-- Choose **Listen again** if you need another pass.
+- Listen to the phrase played by Glass, Wood, String, and Air.
+- Repeat the instrument sequence by clicking the cards or pressing **1–4**.
+- Use **Listen again** if you want another pass.
 
-Use the **Make your own sound** workshop to select a waveform, adjust pitch and brightness, and add echo. The Glass, Wood, String, and Air instruments and workshop tones are synthesized in your browser.
+## Freeplay
+
+Choose an instrument, then play a full chromatic octave from **C to C**, including the sharps. Click the piano keys or use the computer keyboard:
+
+**A W S E D F T G Y H U J K**
+
+Use **− / +** to move the keyboard down or up an octave. The selected instrument plays every note.
+
+## Make your own sound
+
+In the Sound Workshop, choose a waveform and adjust pitch, brightness, and echo, then press **Play your sound**. Audio is synthesized in your browser; no downloads or accounts are needed.
