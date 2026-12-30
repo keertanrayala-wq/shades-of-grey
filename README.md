@@ -4,7 +4,7 @@
 
 ## Play
 
-[Play The Echo Orchestra](https://keertanrayala-wq.github.io/shades-of-grey/shades-of-grey.html?v=sound-workshop)
+[Play The Echo Orchestra](https://keertanrayala-wq.github.io/shades-of-grey/shades-of-grey.html?v=b9e2d84)
 
 ## How to play
 
