@@ -4,7 +4,7 @@ A small monochrome platform puzzle about learning to see a world in two states. 
 
 ## Play
 
-Open [shades-of-grey.html](shades-of-grey.html) in a modern web browser. The game is self-contained and needs no build step.
+[Play Shades of Grey](https://keertanrayala-wq.github.io/shades-of-grey/shades-of-grey.html) in your browser. The game is self-contained and needs no build step.
 
 ## Controls
 
